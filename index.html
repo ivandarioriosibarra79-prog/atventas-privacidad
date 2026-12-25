@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — ATVENTAS</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+      line-height: 1.6;
+      color: #1f2937;
+      background: #f9fafb;
+    }
+    main {
+      background: #ffffff;
+      padding: 28px 24px;
+      border-radius: 12px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    }
+    h1 { color: #065f46; margin-top: 0; }
+    h2 { color: #047857; margin-top: 28px; font-size: 1.2rem; }
+    .meta { color: #4b5563; font-size: 0.95rem; margin-bottom: 20px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    a { color: #059669; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidad — ATVENTAS</h1>
+    <p class="meta">
+      <strong>Última actualización:</strong> 25 de diciembre de 2026<br />
+      <strong>Responsable:</strong> Ambientes Tecnológicos<br />
+      <strong>Aplicación:</strong> ATVENTAS (<code>com.precioslocal.app</code>)<br />
+      <strong>Contacto y soporte:</strong> WhatsApp <a href="https://wa.me/59891494742">+598 91 494 742</a>
+    </p>
+
+    <h2>1. Información que recopilamos y procesamos</h2>
+    <p>ATVENTAS es una aplicación de punto de venta, control de caja, inventario y preventa para comercios. Gestiona dos tipos de información:</p>
+    <ul>
+      <li><strong>Datos locales en el dispositivo:</strong> catálogo de productos, precios, stock, ventas, movimientos de caja (efectivo y POS/débito), gastos, notas, clientes/cuentas corrientes (fiados) y preferencias de configuración (moneda, impresora y roles con PIN local). Esta información se almacena en la base de datos local del equipo (<code>atventas_db</code>).</li>
+      <li><strong>Datos sincronizados en la nube (opcional / según plan de licencia):</strong> correo electrónico del titular, clave de licencia, nombre del comercio, copias de respaldo de la base de datos (<code>.db</code>), paquete de miniaturas de productos (<code>.zip</code>), pedidos de preventa y estado de caja remota en infraestructura privada de Supabase.</li>
+    </ul>
+
+    <h2>2. Permisos del dispositivo</h2>
+    <ul>
+      <li><strong>Cámara (<code>CAMERA</code>):</strong> se utiliza exclusivamente dentro de la app para escanear códigos de barras y tomar fotos de productos. Las imágenes se optimizan y guardan localmente en formato WebP; si el comercio tiene activo el respaldo en la nube, se incluyen en su copia privada.</li>
+      <li><strong>Bluetooth (<code>BLUETOOTH_CONNECT</code>):</strong> se utiliza únicamente para listar y conectarse a impresoras térmicas compatibles (ESC/POS) previamente emparejadas en los ajustes del sistema. ATVENTAS no realiza escaneo Bluetooth en segundo plano ni accede a la ubicación.</li>
+      <li><strong>Internet (<code>INTERNET</code>):</strong> necesario para validar licencias, sincronizar respaldos en la nube y transmitir pedidos de preventa entre equipos autorizados mediante conexiones cifradas (HTTPS / WSS).</li>
+    </ul>
+
+    <h2>3. Uso y protección de los datos</h2>
+    <ul>
+      <li>Los datos se utilizan exclusivamente para operar las funciones de punto de venta, caja, respaldo y sincronización solicitadas por el usuario.</li>
+      <li>No vendemos, alquilamos ni cedemos datos personales ni comerciales a terceros con fines publicitarios o de marketing.</li>
+      <li>La aplicación tiene deshabilitado el respaldo automático sin control del sistema operativo (<code>android:allowBackup="false"</code>).</li>
+    </ul>
+
+    <h2>4. Compartir información con terceros</h2>
+    <p>ATVENTAS permite compartir voluntariamente tickets, comprobantes, reportes o estados de cuenta a través de aplicaciones instaladas en el teléfono (por ejemplo, WhatsApp o exportación PDF/CSV). Esta acción siempre es iniciada manualmente por el usuario.</p>
+
+    <h2>5. Retención y eliminación de datos</h2>
+    <ul>
+      <li><strong>Datos locales:</strong> permanecen en el dispositivo mientras la app esté instalada y pueden eliminarse desde los ajustes de Android o desinstalando la aplicación.</li>
+      <li><strong>Datos en la nube y licencias:</strong> para solicitar la eliminación definitiva de la licencia, respaldos <code>.db</code>, miniaturas <code>.zip</code> o pedidos sincronizados, el titular puede escribir por WhatsApp al <strong>+598 91 494 742</strong> indicando el correo o clave de licencia asociada.</li>
+    </ul>
+
+    <h2>6. Privacidad de menores</h2>
+    <p>ATVENTAS es una herramienta de gestión comercial destinada a adultos. No está dirigida a menores de 13 años ni recopila intencionalmente información de menores.</p>
+
+    <h2>7. Cambios en esta política</h2>
+    <p>Podemos actualizar esta Política de Privacidad para reflejar mejoras o requisitos de Google Play Store. La fecha de última actualización siempre figura al inicio del documento.</p>
+
+    <h2>8. Contacto</h2>
+    <p>
+      <strong>Ambientes Tecnológicos — Soporte ATVENTAS</strong><br />
+      WhatsApp: <a href="https://wa.me/59891494742">+598 91 494 742</a>
+    </p>
+  </main>
+</body>
+</html>
